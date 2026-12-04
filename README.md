@@ -5,7 +5,7 @@
 ### 💬 I am a: -->
 
 <!-- ANIMATED DESCRIPTION -->
-![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%23FFFFFF&center=true&vCenter=true&width=600&lines=This+is+Evans+Kipngeno+Cheruiyot+Software+Engineer;Love+Building+Tech+Solutions;Interested+in+Learning+New+Technologies+in+Tech;Full-stack+Developer;Linux+Enthusiast)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%23FFFFFF&center=true&vCenter=true&width=650&lines=Evans+Kipngeno+Cheruiyot;Software+Engineer+at+Codverts+Systems;Full-Stack+Development+with+Django+%26+Next.js;Building+POS%2C+ERP+%26+M-Pesa+Integrations;DevOps+%7C+Docker%2C+Linux+%26+CI%2FCD)
 
 </div>
 
